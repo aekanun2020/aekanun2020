@@ -28,13 +28,3 @@
 | MCP server สำหรับค้นเอกสาร (RAG) | [fixed-2026-rag-mcp-server-streamablehttp](https://github.com/aekanun2020/fixed-2026-rag-mcp-server-streamablehttp) | repo มี MCP server ที่ค้นเอกสารภาษาไทยแบบ hybrid search | repo ถูก archive แล้ว |
 | ชุด lab ต้นทางของหลักสูตร Agentic AI | [Python-Agent-LangGraph](https://github.com/aekanun2020/Python-Agent-LangGraph) | repo มี lab 9 ชุด ตั้งแต่เรียก LLM ครั้งแรกจนถึง deploy agent เป็น API | repo ยังเปิดอยู่ |
 | ชุดนำเข้าไฟล์ `.sql` เข้า SQL Server | [troubleshooting](https://github.com/aekanun2020/troubleshooting) | repo มีสคริปต์ที่นำเข้าไฟล์ `.sql` ทั้งหมดในคำสั่งเดียว | repo ยังเปิดอยู่ |
-
-## repo รุ่นก่อนที่ถูกแทนที่แล้ว
-
-ผู้เรียนใหม่ไม่ต้องเปิด repo ในตารางนี้ ผู้สอนเก็บ repo เหล่านี้ไว้เพื่ออ้างอิงย้อนหลัง
-
-| repo รุ่นก่อน | repo ใดมาแทน |
-|---|---|
-| [2025-authenticRAG](https://github.com/aekanun2020/2025-authenticRAG) | [student-2026-authenticRAG](https://github.com/aekanun2020/student-2026-authenticRAG) มาแทน repo นี้ |
-| [2025-n8n-mcp](https://github.com/aekanun2020/2025-n8n-mcp) | [student-2026-n8n-mcp](https://github.com/aekanun2020/student-2026-n8n-mcp) มาแทน repo นี้ |
-| [pdpa-graphrag-mcp](https://github.com/aekanun2020/pdpa-graphrag-mcp) | [student-pdpa-graphrag-mcp-v2](https://github.com/aekanun2020/student-pdpa-graphrag-mcp-v2) มาแทน repo นี้ในการสอน ส่วน repo รุ่นก่อนยังเป็นโค้ดประกอบบทความชุด "Why Vector RAG Answers Only Half of a Legal Question" |
