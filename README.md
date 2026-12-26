@@ -34,10 +34,6 @@
 | งาน | งานนี้อยู่ใน repo ใด | repo นี้มีอะไร |
 |---|---|---|
 | Advanced RAG (ปี 2025) | [2025-AdvancedRAG](https://github.com/aekanun2020/2025-AdvancedRAG) | repo มี hands-on 5 ชุด เรื่อง splitter, sparse vector, retriever และการตอบจาก context |
-| Loan ETL Pipeline with CI/CD (ปี 2025) | [2025-07-dataops](https://github.com/aekanun2020/2025-07-dataops) | repo มี ETL pipeline ของข้อมูลเงินกู้ พร้อมชุดทดสอบความถูกต้องของข้อมูล |
-| Course DQM (ปี 2024) | [2024-Course-DQM](https://github.com/aekanun2020/2024-Course-DQM) | repo มีโค้ด workshop และไฟล์ Power BI ของหลักสูตร |
-| Train the Trainer (ปี 2024) | [2024-Train-the-Trainer](https://github.com/aekanun2020/2024-Train-the-Trainer) | repo มีแบบฝึกหัด ETL และ notebook ทดสอบความสัมพันธ์ของข้อมูล |
-| Pandas พื้นฐาน | [Data-Science-using-scikit-learn-and-Spark](https://github.com/aekanun2020/Data-Science-using-scikit-learn-and-Spark) | repo มี notebook 8 ไฟล์ที่สอนการใช้ pandas |
 | EliteClaw | [EliteClaw](https://github.com/aekanun2020/EliteClaw) | repo มีชั้นเชื่อมต่อ MCP server หลายตัวสำหรับ OpenClaw agent |
 
 ## repo รุ่นก่อนที่ถูกแทนที่แล้ว
