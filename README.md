@@ -29,13 +29,6 @@
 | ชุด lab ต้นทางของหลักสูตร Agentic AI | [Python-Agent-LangGraph](https://github.com/aekanun2020/Python-Agent-LangGraph) | repo มี lab 9 ชุด ตั้งแต่เรียก LLM ครั้งแรกจนถึง deploy agent เป็น API | repo ยังเปิดอยู่ |
 | ชุดนำเข้าไฟล์ `.sql` เข้า SQL Server | [troubleshooting](https://github.com/aekanun2020/troubleshooting) | repo มีสคริปต์ที่นำเข้าไฟล์ `.sql` ทั้งหมดในคำสั่งเดียว | repo ยังเปิดอยู่ |
 
-## งานอื่นที่ยังเปิดสาธารณะ
-
-| งาน | งานนี้อยู่ใน repo ใด | repo นี้มีอะไร |
-|---|---|---|
-| Advanced RAG (ปี 2025) | [2025-AdvancedRAG](https://github.com/aekanun2020/2025-AdvancedRAG) | repo มี hands-on 5 ชุด เรื่อง splitter, sparse vector, retriever และการตอบจาก context |
-| EliteClaw | [EliteClaw](https://github.com/aekanun2020/EliteClaw) | repo มีชั้นเชื่อมต่อ MCP server หลายตัวสำหรับ OpenClaw agent |
-
 ## repo รุ่นก่อนที่ถูกแทนที่แล้ว
 
 ผู้เรียนใหม่ไม่ต้องเปิด repo ในตารางนี้ ผู้สอนเก็บ repo เหล่านี้ไว้เพื่ออ้างอิงย้อนหลัง
