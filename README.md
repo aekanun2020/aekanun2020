@@ -38,4 +38,3 @@
 | [2025-authenticRAG](https://github.com/aekanun2020/2025-authenticRAG) | [student-2026-authenticRAG](https://github.com/aekanun2020/student-2026-authenticRAG) มาแทน repo นี้ |
 | [2025-n8n-mcp](https://github.com/aekanun2020/2025-n8n-mcp) | [student-2026-n8n-mcp](https://github.com/aekanun2020/student-2026-n8n-mcp) มาแทน repo นี้ |
 | [pdpa-graphrag-mcp](https://github.com/aekanun2020/pdpa-graphrag-mcp) | [student-pdpa-graphrag-mcp-v2](https://github.com/aekanun2020/student-pdpa-graphrag-mcp-v2) มาแทน repo นี้ในการสอน ส่วน repo รุ่นก่อนยังเป็นโค้ดประกอบบทความชุด "Why Vector RAG Answers Only Half of a Legal Question" |
-| [2026-2025-Best-MCP](https://github.com/aekanun2020/2026-2025-Best-MCP) | repo `fixed-2026-*` 2 repo ในตารางเครื่องมือมาแทน repo นี้ |
